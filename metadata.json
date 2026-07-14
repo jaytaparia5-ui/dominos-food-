@@ -1,0 +1,8 @@
+{
+  "name": "Domino's Clone",
+  "description": "A premium, modern Domino's Pizza inspired web application with Home, About Us, and Products pages, featuring a fully functional floating cart and category filters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
